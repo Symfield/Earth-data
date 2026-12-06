@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T15:05:52.147261+00:00",
-  "last_updated": "2026-12-05T15:05:52.147261+00:00",
+  "timestamp": "2026-12-06T15:06:32.542728+00:00",
+  "last_updated": "2026-12-06T15:06:32.542728+00:00",
   "status": "live",
   "semi_axes": {
     "a": 1.1,
@@ -8,9 +8,9 @@
     "c": 1.0
   },
   "bias_vector": {
-    "x": 0.31957213415697144,
+    "x": 0.31650077563432694,
     "y": 0.5,
-    "z": 6.799062036077151e-06
+    "z": -8.582384416753056e-05
   },
   "fuzzy_weights": [
     0.3,
@@ -19,29 +19,28 @@
     0.3,
     0.3
   ],
-  "fci": 2.1,
+  "fci": 2.04,
   "itci": 1.8,
-  "field_coherence_index": 2.1,
+  "field_coherence_index": 2.04,
   "metric_tensor": {
     "a": 1.1,
     "b": 1.05,
     "c": 1.0
   },
   "iers_data": {
-    "x_pole_mas": 103.94,
-    "y_pole_mas": 340.38,
-    "ut1_utc_ms": -96.876,
+    "x_pole_mas": 102.95,
+    "y_pole_mas": 341.21,
+    "ut1_utc_ms": -97.921,
     "source": "IERS_C04_REAL",
     "quality": "good"
   },
   "grace_data": {
-    "global_mean_lwe_cm": -0.954,
-    "global_std_lwe_cm": 27.389,
-    "greenland_lwe_cm": 0,
-    "antarctica_lwe_cm": -1.063,
-    "source": "GRACE-FO_REAL",
-    "dataset": "TELLUS_GRAC-GRFO_MASCON_GRID_RL06.3_V4",
-    "quality": "good"
+    "global_mean_lwe_cm": 3.88,
+    "global_std_lwe_cm": 11.357,
+    "greenland_lwe_cm": -177.039,
+    "antarctica_lwe_cm": -85.096,
+    "source": "ESTIMATED",
+    "quality": "estimated"
   },
   "v2": {
     "ring_weights_r": [
@@ -51,7 +50,7 @@
       0.3,
       0.3
     ],
-    "fci_legacy_estimator": 2.1,
+    "fci_legacy_estimator": 2.04,
     "ring_profile_MH": {
       "M": 0.3,
       "H": 1.0
@@ -64,7 +63,7 @@
   },
   "data_sources": [
     "IERS_C04_REAL",
-    "GRACE-FO_REAL"
+    "ESTIMATED"
   ],
   "data_quality": "good",
   "framework_version": "3.2.0-v2-vocabulary"
