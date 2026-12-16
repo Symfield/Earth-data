@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T00:18:06.359208+00:00",
-  "last_updated": "2026-12-15T00:18:06.359208+00:00",
+  "timestamp": "2026-12-16T01:51:11.411073+00:00",
+  "last_updated": "2026-12-16T01:51:11.411073+00:00",
   "status": "live",
   "semi_axes": {
     "a": 1.1,
@@ -8,9 +8,9 @@
     "c": 1.0
   },
   "bias_vector": {
-    "x": 0.28841209363538167,
+    "x": 0.2950719784127028,
     "y": 0.5,
-    "z": -0.0006052256896139719
+    "z": -0.0006234431206525747
   },
   "fuzzy_weights": [
     0.3,
@@ -19,26 +19,26 @@
     0.3,
     0.3
   ],
-  "fci": 2.04,
+  "fci": 2.0,
   "itci": 1.8,
-  "field_coherence_index": 2.04,
+  "field_coherence_index": 2.0,
   "metric_tensor": {
     "a": 1.1,
     "b": 1.05,
     "c": 1.0
   },
   "iers_data": {
-    "x_pole_mas": 91.72,
-    "y_pole_mas": 344.61,
-    "ut1_utc_ms": -102.729,
-    "source": "IERS_C04_REAL",
-    "quality": "good"
+    "x_pole_mas": 120.0,
+    "y_pole_mas": 316.0,
+    "ut1_utc_ms": 75.0,
+    "source": "FALLBACK",
+    "quality": "estimated"
   },
   "grace_data": {
-    "global_mean_lwe_cm": 1.422,
-    "global_std_lwe_cm": 20.269,
-    "greenland_lwe_cm": -191.999,
-    "antarctica_lwe_cm": -121.749,
+    "global_mean_lwe_cm": -1.73,
+    "global_std_lwe_cm": 18.568,
+    "greenland_lwe_cm": -199.42,
+    "antarctica_lwe_cm": -120.68,
     "source": "ESTIMATED",
     "quality": "estimated"
   },
@@ -50,7 +50,7 @@
       0.3,
       0.3
     ],
-    "fci_legacy_estimator": 2.04,
+    "fci_legacy_estimator": 2.0,
     "ring_profile_MH": {
       "M": 0.3,
       "H": 1.0
@@ -62,9 +62,9 @@
     "notes": "Coherence = persistence of relational structure through change; rings are retrievability, not coherence. See paper V2."
   },
   "data_sources": [
-    "IERS_C04_REAL",
+    "FALLBACK",
     "ESTIMATED"
   ],
-  "data_quality": "good",
+  "data_quality": "estimated",
   "framework_version": "3.2.0-v2-vocabulary"
 }
