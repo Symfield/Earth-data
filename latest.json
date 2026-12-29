@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T15:26:39.407699+00:00",
-  "last_updated": "2026-12-28T15:26:39.407699+00:00",
+  "timestamp": "2026-12-29T14:29:25.806275+00:00",
+  "last_updated": "2026-12-29T14:29:25.806275+00:00",
   "status": "live",
   "semi_axes": {
     "a": 1.1,
@@ -8,9 +8,9 @@
     "c": 1.0
   },
   "bias_vector": {
-    "x": 0.24182409296332755,
+    "x": 0.23773630031987258,
     "y": 0.5,
-    "z": -0.0008250277503755723
+    "z": -0.0008585689753380152
   },
   "fuzzy_weights": [
     0.3,
@@ -35,10 +35,10 @@
     "quality": "good"
   },
   "grace_data": {
-    "global_mean_lwe_cm": -2.372,
-    "global_std_lwe_cm": 14.025,
-    "greenland_lwe_cm": -168.661,
-    "antarctica_lwe_cm": -82.863,
+    "global_mean_lwe_cm": 1.276,
+    "global_std_lwe_cm": 15.368,
+    "greenland_lwe_cm": -201.317,
+    "antarctica_lwe_cm": -85.273,
     "source": "ESTIMATED",
     "quality": "estimated"
   },
