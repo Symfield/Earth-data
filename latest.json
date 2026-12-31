@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T13:34:25.977710+00:00",
-  "last_updated": "2026-12-30T13:34:25.977710+00:00",
+  "timestamp": "2026-12-31T13:48:58.532761+00:00",
+  "last_updated": "2026-12-31T13:48:58.532761+00:00",
   "status": "live",
   "semi_axes": {
     "a": 1.1,
@@ -8,9 +8,9 @@
     "c": 1.0
   },
   "bias_vector": {
-    "x": 0.23391172931751242,
+    "x": 0.23024801959214541,
     "y": 0.5,
-    "z": -0.0008801430778042137
+    "z": -0.0009633547700237924
   },
   "fuzzy_weights": [
     0.3,
@@ -28,17 +28,17 @@
     "c": 1.0
   },
   "iers_data": {
-    "x_pole_mas": 73.19,
-    "y_pole_mas": 359.51,
-    "ut1_utc_ms": -120.791,
+    "x_pole_mas": 72.69,
+    "y_pole_mas": 361.23,
+    "ut1_utc_ms": -122.549,
     "source": "IERS_C04_REAL",
     "quality": "good"
   },
   "grace_data": {
-    "global_mean_lwe_cm": -6.954,
-    "global_std_lwe_cm": 12.988,
-    "greenland_lwe_cm": -235.096,
-    "antarctica_lwe_cm": -127.665,
+    "global_mean_lwe_cm": 11.176,
+    "global_std_lwe_cm": 12.93,
+    "greenland_lwe_cm": -238.89,
+    "antarctica_lwe_cm": -67.664,
     "source": "ESTIMATED",
     "quality": "estimated"
   },
